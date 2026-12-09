@@ -1,0 +1,15 @@
+{
+  "name": "shizuka",
+  "owner": { "name": "SBI FPaaS workspace" },
+  "metadata": {
+    "description": "Shizuka — trợ lý dự án SBI FPaaS cho Claude Code: MCP server (OAuth) + skill định tuyến tool."
+  },
+  "plugins": [
+    {
+      "name": "shizuka",
+      "source": "./plugins/shizuka",
+      "description": "Kết nối Claude Code tới workspace Shizuka: wiki, issue, sprint, Drive/Sheet, Slack, DB, memory dự án.",
+      "category": "productivity"
+    }
+  ]
+}
