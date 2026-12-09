@@ -3,7 +3,7 @@
     "shizuka": {
       "type": "http",
       "url": "https://project2038.sun-asterisk.vn/workspace/api/mcp",
-      "headers": { "X-Shizuka-Plugin": "1.0.0" }
+      "headers": { "X-Shizuka-Plugin": "1.0.1" }
     }
   }
 }

@@ -244,6 +244,10 @@ Hướng dẫn đầy đủ (mode duyệt, settings, sự cố): `docs/szk.md`.
   rồi bấm **Cho phép** trên trang Workspace (OAuth, tự làm mới). Còn cắm tay bằng token
   dán (~30 ngày) thì chạy lại `curl -fsSL https://project2038.sun-asterisk.vn/shizuka.sh | bash`
   (Windows: `irm https://project2038.sun-asterisk.vn/shizuka.ps1 | iex`) để chuyển sang plugin.
+- Người dùng muốn **xem / thu hồi máy hay app đã kết nối** Shizuka (mất máy, đổi máy, lỡ cấp
+  quyền) → trang **Ứng dụng đã kết nối** `https://project2038.sun-asterisk.vn/workspace/api/oauth/grants`
+  (thu hồi từng máy, web không bị đăng xuất). Muốn **cập nhật plugin ngay** thay vì chờ tự cập nhật →
+  `claude plugin update shizuka@shizuka` rồi `/reload-plugins`.
 - `assignee is not a member of this project` → dùng danh sách member trong thông báo.
 - Tool báo đã đổi tên / bị gỡ, kết quả tool có dòng `[shizuka] Danh sách tool đã cập nhật…`,
   hoặc người dùng hỏi "Shizuka có gì mới" → gọi `whats_new` (phiên bản catalog, thay đổi gần
