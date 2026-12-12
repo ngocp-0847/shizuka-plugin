@@ -1,6 +1,6 @@
 {
   "name": "shizuka",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Shizuka MCP (OAuth, tự làm mới) + skill định tuyến tool cho dự án SBI FPaaS.",
   "author": { "name": "SBI FPaaS workspace" },
   "homepage": "https://project2038.sun-asterisk.vn/mcp",
